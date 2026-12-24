@@ -37,7 +37,7 @@
   "dependencies": {
     "@microsoft/applicationinsights-clickanalytics-js": "^3.4.8",
     "@microsoft/applicationinsights-web": "^3.4.8",
-    "@ministryofjustice/frontend": "^13.0.1",
+    "@ministryofjustice/frontend": "^13.1.0",
     "@ministryofjustice/hmpps-court-cases-release-dates-design": "^5.5.1",
     "@ministryofjustice/hmpps-precommit-hooks": "3.1.0",
     "@tsconfig/node24": "^24.0.6",
@@ -102,7 +102,7 @@
     "esbuild-plugin-copy": "^2.1.1",
     "esbuild-plugin-manifest": "^1.0.5",
     "esbuild-sass-plugin": "^3.7.0",
-    "glob": "^15.0.8",
+    "glob": "^15.0.9",
     "jest": "^30.5.2",
     "jest-html-reporter": "^4.4.3",
     "jest-junit": "^17.0.0",
